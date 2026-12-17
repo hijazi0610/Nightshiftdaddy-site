@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620">
+    <defs>
+      <g id="cat">
+        <path d="M150 300 C 60 300 40 230 70 190 C 90 165 115 160 120 160 L 105 70 L 140 110 C 145 108 155 108 160 110 L 195 70 L 180 160 C 185 160 210 165 230 190 C 260 230 240 300 150 300 Z"/>
+        <path d="M225 260 C 280 250 285 200 265 175" fill="none" stroke-width="26" stroke-linecap="round" class="tail"/>
+      </g>
+      <g id="dog">
+        <ellipse cx="150" cy="215" rx="100" ry="80"/>
+        <circle cx="150" cy="130" r="62"/>
+        <ellipse cx="92" cy="140" rx="26" ry="52" transform="rotate(18 92 140)"/>
+        <ellipse cx="208" cy="140" rx="26" ry="52" transform="rotate(-18 208 140)"/>
+      </g>
+      <g id="bird">
+        <ellipse cx="140" cy="200" rx="100" ry="78"/>
+        <circle cx="200" cy="120" r="52"/>
+        <polygon points="245,108 290,124 245,138"/>
+        <polygon points="55,190 5,150 20,225"/>
+      </g>
+      <g id="faceCat"><circle cx="128" cy="160" r="9"/><circle cx="172" cy="160" r="9"/><path d="M141 180 L150 190 L159 180 Z"/></g>
+      <g id="faceDog"><circle cx="128" cy="125" r="9"/><circle cx="172" cy="125" r="9"/><ellipse cx="150" cy="155" rx="16" ry="11"/></g>
+      <g id="faceBird"><circle cx="215" cy="110" r="9"/></g>
+    </defs>
+    <rect x="10" y="22" width="940" height="590" rx="56" fill="#B98446"/>
+    <rect x="0" y="0" width="940" height="590" rx="56" fill="#E2B574"/>
+    <g stroke="#D4A262" stroke-width="5" fill="none" opacity=".7">
+      <path d="M40 110 C 300 90 600 140 900 100"/><path d="M40 300 C 280 330 640 270 900 310"/><path d="M40 480 C 320 455 600 510 900 470"/>
+    </g>
+    <!-- slots with matching pictures underneath -->
+    <g transform="translate(15 150)">
+      <use href="#cat" fill="#A8733A" stroke="#A8733A"/>
+      <g id="picCat" opacity="0" transform="translate(150 185) scale(.82) translate(-150 -185)"><use href="#cat" fill="#F7C48C" stroke="#F7C48C"/><use href="#faceCat" fill="#3B2A1E"/></g>
+    </g>
+    <g transform="translate(320 150)">
+      <use href="#dog" fill="#A8733A"/>
+      <g id="picDog" opacity="0" transform="translate(150 185) scale(.82) translate(-150 -185)"><use href="#dog" fill="#D9B48E"/><use href="#faceDog" fill="#3B2A1E"/></g>
+    </g>
+    <g transform="translate(635 150)">
+      <use href="#bird" fill="#A8733A"/>
+      <g id="picBird" opacity="0" transform="translate(150 185) scale(.82) translate(-150 -185)"><use href="#bird" fill="#A9D3EE"/><use href="#faceBird" fill="#3B2A1E"/></g>
+    </g>
+    <!-- pieces -->
+    <g transform="translate(15 150)"><g id="pCat">
+      <use href="#cat" fill="#F29E4C" stroke="#F29E4C"/><use href="#faceCat" fill="#3B2A1E"/>
+      <circle cx="150" cy="250" r="30" fill="#B83A1A"/><circle cx="150" cy="244" r="30" fill="#E4572E"/><circle cx="140" cy="234" r="9" fill="#fff" opacity=".6"/>
+    </g></g>
+    <g transform="translate(320 150)"><g id="pDog">
+      <use href="#dog" fill="#B5835A"/><use href="#faceDog" fill="#3B2A1E"/>
+      <circle cx="150" cy="226" r="30" fill="#B83A1A"/><circle cx="150" cy="220" r="30" fill="#E4572E"/><circle cx="140" cy="210" r="9" fill="#fff" opacity=".6"/>
+    </g></g>
+    <g transform="translate(635 150)"><g id="pBird">
+      <use href="#bird" fill="#4FA3D9"/><use href="#faceBird" fill="#3B2A1E"/>
+      <ellipse cx="120" cy="205" rx="48" ry="30" fill="#3E86B8"/>
+      <circle cx="150" cy="206" r="30" fill="#B83A1A"/><circle cx="150" cy="200" r="30" fill="#E4572E"/><circle cx="140" cy="190" r="9" fill="#fff" opacity=".6"/>
+    </g></g>
+    <!-- knob highlight ring -->
+    
+  </svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="180 580 840 760">
+      <path d="M760 1080 Q 940 1110 990 1240 Q 880 1215 740 1210 Z" fill="#5DB36D"/>
+      <g fill="#4E9E5D"><polygon points="249,927 196,839 297,824"/><polygon points="324,792 322,689 418,726"/><polygon points="457,712 507,621 571,702"/><polygon points="613,709 701,656 716,757"/><polygon points="748,784 851,782 814,878"/></g>
+      <ellipse cx="420" cy="1292" rx="74" ry="42" fill="#5DB36D"/>
+      <ellipse cx="660" cy="1292" rx="74" ry="42" fill="#5DB36D"/>
+      <circle cx="540" cy="1000" r="300" fill="#6CC17A"/>
+      <ellipse cx="248" cy="1050" rx="34" ry="56" fill="#5DB36D" transform="rotate(25 248 1050)"/>
+      <ellipse cx="832" cy="1050" rx="34" ry="56" fill="#5DB36D" transform="rotate(-25 832 1050)"/>
+      <circle cx="470" cy="790" r="22" fill="#2C2118"/><circle cx="610" cy="790" r="22" fill="#2C2118"/>
+      <circle cx="477" cy="782" r="7" fill="#fff"/><circle cx="617" cy="782" r="7" fill="#fff"/>
+      <circle cx="425" cy="830" r="18" fill="#F59AA0" opacity=".6"/><circle cx="655" cy="830" r="18" fill="#F59AA0" opacity=".6"/>
+      <path d="M515 818 Q 540 840 565 818" fill="none" stroke="#2C2118" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="540" cy="1040" r="200" fill="#fff" stroke="#E9DCC8" stroke-width="14"/>
+      <g stroke="#C9B597" stroke-width="6" stroke-linecap="round"><line x1="540.0" y1="866.0" x2="540.0" y2="850.0"/><line x1="627.0" y1="889.3" x2="635.0" y2="875.5"/><line x1="690.7" y1="953.0" x2="704.5" y2="945.0"/><line x1="714.0" y1="1040.0" x2="730.0" y2="1040.0"/><line x1="690.7" y1="1127.0" x2="704.5" y2="1135.0"/><line x1="627.0" y1="1190.7" x2="635.0" y2="1204.5"/><line x1="540.0" y1="1214.0" x2="540.0" y2="1230.0"/><line x1="453.0" y1="1190.7" x2="445.0" y2="1204.5"/><line x1="389.3" y1="1127.0" x2="375.5" y2="1135.0"/><line x1="366.0" y1="1040.0" x2="350.0" y2="1040.0"/><line x1="389.3" y1="953.0" x2="375.5" y2="945.0"/><line x1="453.0" y1="889.3" x2="445.0" y2="875.5"/></g>
+    <path d="M540 1040 L540.0 875.0 A165 165 0 0 1 656.7 923.3 Z" fill="#E4572E"/><path d="M540 1040 L656.7 923.3 A165 165 0 0 1 705.0 1040.0 Z" fill="#F29E4C"/><path d="M540 1040 L705.0 1040.0 A165 165 0 0 1 656.7 1156.7 Z" fill="#F6D55C"/><path d="M540 1040 L656.7 1156.7 A165 165 0 0 1 540.0 1205.0 Z" fill="#6CC17A"/><path d="M540 1040 L540.0 1205.0 A165 165 0 0 1 423.3 1156.7 Z" fill="#4FA3D9"/><path d="M540 1040 L423.3 1156.7 A165 165 0 0 1 375.0 1040.0 Z" fill="#8E6CC9"/><circle cx="540" cy="1040" r="48" fill="#fff"/><rect x="534" y="1000" width="12" height="80" rx="6" fill="#C9B597" transform="rotate(270 540 1040)"/></svg>
